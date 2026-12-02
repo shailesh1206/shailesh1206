@@ -1,16 +1,10 @@
-\<h1 align="center">Hi 👋, I'm Shailesh Chaudhari\</h1>
+# 👋 Hi, I'm Shailesh Chaudhari
 
-\<h3 align="center">Full Stack Developer | Backend Engineering | Node.js | Generative AI\</h3>
+### Full Stack Developer | Backend Engineering | Node.js | Generative AI
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Backend+Developer;Building+Scalable+REST+APIs;Exploring+Generative+AI+%26+LLMs](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer;Backend+Developer;Building+Scalable+REST+APIs;Exploring+Generative+AI+%26+LLMs)" alt="Typing SVG" />
-\</p>
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Backend+Developer;Building+Scalable+REST+APIs;Exploring+Generative+AI+%26+LLMs)
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/shailesh1206](https://github.com/shailesh1206)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=shailesh1206&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=shailesh1206\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-&#x20; \</a>
-\</p>
+![Profile Views](https://komarev.com/ghpvc/?username=shailesh1206&label=Profile%20Views&color=0e75b6&style=flat)
 
 ---
 
@@ -18,55 +12,58 @@
 
 I'm a Full Stack Developer passionate about building scalable backend systems, modern web applications, and AI-powered solutions.
 
-- 💻 Experienced in full-stack and backend application development.
-- 🚀 Building RESTful APIs, microservices, and scalable backend architectures.
-- 🔗 Experienced in third-party integrations, payment gateways, and webhooks.
-- 🤖 Exploring Generative AI, RAG, LLMs, and Vector Databases.
-- ☁️ Working with AWS, Docker, Nginx, and CI/CD.
-- 🎯 Interested in system design, performance optimization, and problem-solving.
+- 💻 Full Stack and Backend Application Development.
+- 🚀 RESTful APIs, Microservices, and Backend Architecture.
+- 🔗 Third-party Integrations, Payment Gateways, and Webhooks.
+- 🤖 Generative AI, RAG, LLMs, and Vector Databases.
+- ☁️ AWS, Docker, Nginx, and CI/CD.
+- 🎯 System Design, Performance Optimization, and Problem Solving.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+**Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,python,java,dart](https://skillicons.dev/icons?i=js,ts,python,java,dart)" />
-\</p>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### Frontend Development
+**Frontend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css](https://skillicons.dev/icons?i=react,nextjs,html,css)" />
-\</p>
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
 
-### Backend Development
+**Backend Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs](https://skillicons.dev/icons?i=nodejs,express,nestjs)" />
-\</p>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
 
-### Databases & Caching
+**Databases**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis](https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis)" />
-\</p>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### Cloud, DevOps & Tools
+**Cloud & DevOps**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=aws,docker,nginx,linux,git,github,postman,vscode](https://skillicons.dev/icons?i=aws,docker,nginx,linux,git,github,postman,vscode)" /> \</p>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### AI & Generative AI
+**AI & Generative AI**
 
-- Generative AI and Large Language Models (LLMs)
+- Generative AI and LLMs
 - Retrieval-Augmented Generation (RAG)
 - LangChain and Embeddings
 - Vector Databases (Milvus)
 - Amazon Bedrock
-- AI-powered applications
 
-### Integrations & Technologies
+**Integrations & Technologies**
 
 - Stripe and Bridge.xyz
 - REST APIs and Webhooks
@@ -78,24 +75,20 @@ I'm a Full Stack Developer passionate about building scalable backend systems, m
 
 ## 🚀 Featured Projects
 
-### 1. Witnessly
-
+### Witnessly
 AI-powered application.
 
-### 2. XBorder – FinTech Platform
+### XBorder – FinTech Platform
+- Backend API development.
+- Stripe and Bridge.xyz integrations.
+- Payment processing and fund management.
+- REST APIs and Webhook integrations.
 
-- Developed backend APIs and application features.
-- Integrated Stripe and Bridge.xyz services.
-- Worked on payment processing and fund management.
-- Implemented REST APIs and webhook integrations.
+### 99 Yards Academy
+- Application development.
+- Backend API integration.
 
-### 3. 99 Yards Academy
-
-- Application development and backend integration.
-- REST API development and application functionality.
-
-### 4. Team Portal
-
+### Team Portal
 - Full-stack application development.
 - Backend API integration and application management.
 
@@ -105,44 +98,32 @@ AI-powered application.
 
 **Full Stack Developer**
 
-Worked on:
-
 - Node.js and Next.js application development.
 - REST API design and development.
 - PostgreSQL and Redis database management.
-- AWS infrastructure and application deployment.
+- AWS infrastructure and deployment.
 - Docker-based application deployment.
 - Third-party API and payment integrations.
-- Backend performance and optimization.
+- Backend performance optimization.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=shailesh1206&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=shailesh1206\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=shailesh1206&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=shailesh1206\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shailesh1206&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=shailesh1206&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=shailesh1206\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shailesh1206&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=shailesh1206&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/shailesh1206](https://github.com/shailesh1206)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)" >
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shailesh1206)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Building scalable solutions. Learning continuously. Growing every day. 🚀\</b>
-\</p>
+**Building scalable solutions. Learning continuously. Growing every day. 🚀**
